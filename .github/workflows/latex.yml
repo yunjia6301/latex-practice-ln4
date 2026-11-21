@@ -17,11 +17,11 @@ jobs:
       - name: Compile paper
         uses: xu-cheng/latex-action@v4
         with:
-          root_file: two_conjectures_elliptic_Deng_Kou_Zhong (2).tex
+          root_file: elliptic-paper.tex
 
       - name: Save PDF
         uses: actions/upload-artifact@v7
         with:
-          name: two_conjectures_elliptic_Deng_Kou_Zhong (2)-pdf
-          path: two_conjectures_elliptic_Deng_Kou_Zhong (2).pdf
+          name: elliptic-paper-pdf
+          path: elliptic-paper.pdf
           if-no-files-found: error
