@@ -1,0 +1,27 @@
+name: Compile LaTeX
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v6
+
+      - name: Compile paper
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: two_conjectures_elliptic_Deng_Kou_Zhong (2).tex
+
+      - name: Save PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: two_conjectures_elliptic_Deng_Kou_Zhong (2)-pdf
+          path: two_conjectures_elliptic_Deng_Kou_Zhong (2).pdf
+          if-no-files-found: error
