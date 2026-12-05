@@ -1,4 +1,4 @@
-# My mathemat notes
+# My math notes
 
 we push the endpoint to $\ln 4$.
 
