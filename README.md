@@ -1,4 +1,4 @@
-# My math notes
+# revisiting undergrade thesis!
 
 we push the endpoint to $\ln 4$.
 
